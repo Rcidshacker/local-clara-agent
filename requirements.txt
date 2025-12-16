@@ -1,0 +1,20 @@
+# --- The Core Brain (LLM & Logic) ---
+dspy-ai==2.4.0          # The Prompt Optimizer
+langgraph>=0.1.0        # The Agent Loop Manager
+langchain==0.1.0        # Utilities
+ollama==0.1.6           # Python wrapper for Ollama
+
+# --- The Memory (Databases) ---
+chromadb==0.4.22        # Local Vector DB
+networkx==3.2.1         # Local Graph DB
+
+# --- Data Handling ---
+pypdf==4.0.1            # Reading PDFs
+pandas==2.2.0           # Data manipulation
+numpy==1.26.3           # Math ops
+
+# --- The Interface (API & UI) ---
+fastapi==0.109.0        # The Backend API
+uvicorn==0.27.0         # The Server
+gradio==4.16.0          # The Chat UI
+python-dotenv==1.0.1    # Managing secrets

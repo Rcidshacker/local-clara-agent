@@ -1,0 +1,88 @@
+# ========================================
+# Ultimate CLaRa Agent - .gitignore
+# ========================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual Environment ---
+venv/
+env/
+ENV/
+.venv/
+
+# --- IDE / Editors ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Storage (Generated at runtime) ---
+storage/
+*.gpickle
+
+# --- Data (Optional: remove if you want to include sample data) ---
+# data/
+
+# --- OS Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Environment Variables ---
+.env
+.env.local
+.env.*.local
+
+# --- Testing ---
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# --- Build Artifacts ---
+*.manifest
+*.spec
+
+# --- Misc ---
+.cache/
+.temp/
+tmp/
